@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <meta charset="UTF-8">
+        <title>Catálogo</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+        <header>
+            <h1>Loja</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="catalogo.html">Catálogo</a></li>
+                    <li><a href="carrinho.html">Carrinho</a></li>
+                </ul>
+            </nav>
+        </header>
+        
+        <main>
+            <h2>Catálogo de produtos</h2>
+
+            <div class="lista-produtos">
+            
+                <section class="item-produto">
+                    <h3>Arroz 5kg</h3>
+
+                    <img src="arroz.jpeg" width="200" alt="Arroz 5kg">
+
+                    <p class="preco-produto">Preço: R$ 24,30</p>
+
+                    <form action="/carrinho" method="POST">
+                        <input type="hidden" name="produto" value="Arroz 5kg">
+                        <input type="hidden" name="preco" value="24.30">
+
+                        <label for="quantidade-arroz">Quantidade:</label>
+                        <input type="number" id="quantidade-arroz" name="quantidade" min="1" value="1">
+
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                </section>
+
+                <section class="item-produto">
+                    <h3>Feijão 1kg</h3>
+
+                    <img src="feijao.jpg" width="200" alt="Feijão 1kg">
+
+                    <p class="preco-produto">Preço: R$ 7,99</p>
+
+                    <form action="/carrinho" method="POST">
+                        <input type="hidden" name="produto" value="Feijão 1kg">
+                        <input type="hidden" name="preco" value="7.99">
+
+                        <label for="quantidade-feijao">Quantidade:</label>
+                        <input type="number" id="quantidade-feijao" name="quantidade" min="1" value="1">
+
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                </section>
+
+                <section class="item-produto">
+                    <h3>Detergente 500ml</h3>
+
+                    <img src="detergente.jpeg" width="200" alt="Detergente 500ml">
+
+                    <p class="preco-produto">Preço: R$ 3,90</p>
+
+                    <form action="/carrinho" method="POST">
+                        <input type="hidden" name="produto" value="Detergente 500ml">
+                        <input type="hidden" name="preco" value="3.90">
+
+                        <label for="quantidade-detergente">Quantidade:</label>
+                        <input type="number" id="quantidade-detergente" name="quantidade" min="1" value="1">
+
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                </section>
+
+                <section class="item-produto">
+                    <h3>Kit Aparelho de barbear</h3>
+
+                    <img src="aparelho.jpeg" width="200" alt="Kit Aparelho de barbear">
+
+                    <p class="preco-produto">Preço: R$ 23,50</p>
+
+                    <form action="/carrinho" method="POST">
+                        <input type="hidden" name="produto" value="Kit Aparelho de barbear">
+                        <input type="hidden" name="preco" value="23.50">
+
+                        <label for="quantidade-aparelho">Quantidade:</label>
+                        <input type="number" id="quantidade-aparelho" name="quantidade" min="1" value="1">
+
+                        <button type="submit">Adicionar ao carrinho</button>
+                    </form>
+                </section>
+
+            </div>
+
+        </main>
+
+    </body>
+
+</html>
